@@ -1,0 +1,1 @@
+/home/shrek/.config/omarchy/current/theme/neovim.lua
